@@ -7,8 +7,7 @@ def generator_numbers(text: str) -> Iterator[float]:
 
 
 def sum_profit(text: str, func: Callable):
-    for num in generator_numbers(text):
-        return sum(generator_numbers(text))
+    return sum(func(text))
     
 #Perevirka:
 text = "Загальний дохід працівника складається з декількох частин: 1000.01 як основний дохід, доповнений додатковими надходженнями 27.45 і 324.00 доларів."
